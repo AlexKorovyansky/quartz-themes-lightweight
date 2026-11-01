@@ -71,7 +71,7 @@
     "defaultOrder": 10,
     "defaultEnabled": true,
     "defaultOptions": {
-      "theme": "tokyo-night",
+      "theme": "oxygen",
       "mode": "both"
     },
     "optionSchema": {

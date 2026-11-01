@@ -16,7 +16,7 @@ import { composeCSS } from "./composer";
 import { processStyleSettings, loadStyleSettings } from "./styleSettings";
 import { TEMPLATE_OVERRIDE_CSS } from "./templateCSS";
 
-const defaultOptions: ThemeOptions = { theme: "tokyo-night", mode: "both" };
+const defaultOptions: ThemeOptions = { theme: "oxygen", mode: "both" };
 
 /**
  * Font variable names to extract for inter-plugin communication.
